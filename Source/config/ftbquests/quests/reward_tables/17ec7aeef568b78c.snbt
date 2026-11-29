@@ -42,7 +42,7 @@
 			id: "1916D71F4D55D6A5"
 			item: {
 				count: 1
-				id: "envirocore:obsidian_plate"
+				id: "ftbmaterials:obsidian_plate"
 			}
 			random_bonus: 8
 			weight: 100.0f

@@ -82,7 +82,7 @@
 					id: "1666E2C8E043D0C0"
 					item: {
 						count: 1
-						id: "envirocore:obsidian_plate"
+						id: "ftbmaterials:obsidian_plate"
 					}
 					random_bonus: 4
 					team_reward: true
