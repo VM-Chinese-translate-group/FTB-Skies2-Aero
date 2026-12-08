@@ -440,10 +440,6 @@
 						abilities: {
 							abilities: {
 								envy: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										incoming_damage_multiplier: {
 											initialQuality: 10
@@ -454,10 +450,6 @@
 									}
 								}
 								gluttony: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										early_multiplier: {
 											initialQuality: 10
@@ -468,10 +460,6 @@
 									}
 								}
 								greed: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										chance: {
 											initialQuality: 10
@@ -485,10 +473,6 @@
 									}
 								}
 								lust: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										amount: {
 											initialQuality: 10
@@ -499,10 +483,6 @@
 									}
 								}
 								pride: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										multiplier: {
 											initialQuality: 10
@@ -510,10 +490,6 @@
 									}
 								}
 								sloth: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										speed: {
 											initialQuality: 10
@@ -524,10 +500,6 @@
 									}
 								}
 								wrath: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										early_multiplier: {
 											initialQuality: 10

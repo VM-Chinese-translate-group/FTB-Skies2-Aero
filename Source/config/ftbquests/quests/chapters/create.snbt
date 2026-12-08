@@ -3331,7 +3331,7 @@
 				}
 				{
 					id: "11DE30A5FF4F39CC"
-					item: { count: 1, id: "nep:sequenced_assembly_linker" }
+					item: { count: 1, id: "nep:linker" }
 					type: "item"
 				}
 			]

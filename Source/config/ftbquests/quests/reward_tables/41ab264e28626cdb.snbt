@@ -5,10 +5,6 @@
 				abilities: {
 					abilities: {
 						envy: {
-							lock: {
-								breaks: 5
-							}
-							points: 0
 							stats: {
 								incoming_damage_multiplier: {
 									initialQuality: 10
@@ -19,10 +15,6 @@
 							}
 						}
 						gluttony: {
-							lock: {
-								breaks: 5
-							}
-							points: 0
 							stats: {
 								early_multiplier: {
 									initialQuality: 10
@@ -33,10 +25,6 @@
 							}
 						}
 						greed: {
-							lock: {
-								breaks: 5
-							}
-							points: 0
 							stats: {
 								chance: {
 									initialQuality: 10
@@ -50,10 +38,6 @@
 							}
 						}
 						lust: {
-							lock: {
-								breaks: 5
-							}
-							points: 0
 							stats: {
 								amount: {
 									initialQuality: 10
@@ -64,10 +48,6 @@
 							}
 						}
 						pride: {
-							lock: {
-								breaks: 5
-							}
-							points: 0
 							stats: {
 								multiplier: {
 									initialQuality: 10
@@ -75,10 +55,6 @@
 							}
 						}
 						sloth: {
-							lock: {
-								breaks: 5
-							}
-							points: 0
 							stats: {
 								speed: {
 									initialQuality: 10
@@ -89,10 +65,6 @@
 							}
 						}
 						wrath: {
-							lock: {
-								breaks: 5
-							}
-							points: 0
 							stats: {
 								early_multiplier: {
 									initialQuality: 10
@@ -143,10 +115,6 @@
 						abilities: {
 							abilities: {
 								rewind: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										time: {
 											initialQuality: 10
@@ -173,10 +141,6 @@
 						abilities: {
 							abilities: {
 								camouflage: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										absorption: {
 											initialQuality: 7
@@ -190,10 +154,6 @@
 									}
 								}
 								revival: {
-									lock: {
-										breaks: 0
-									}
-									points: 0
 									stats: {
 										damage: { }
 										heal: { }
@@ -225,10 +185,6 @@
 						abilities: {
 							abilities: {
 								bounce: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										damage: {
 											initialQuality: 10
@@ -267,10 +223,6 @@
 						abilities: {
 							abilities: {
 								gliding: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										damage: {
 											initialQuality: 7
@@ -284,10 +236,6 @@
 									}
 								}
 								slots: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										amount: {
 											initialQuality: 8
@@ -314,10 +262,6 @@
 						abilities: {
 							abilities: {
 								reflection: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										bounces: {
 											initialQuality: 4
@@ -359,10 +303,6 @@
 						abilities: {
 							abilities: {
 								regeneration: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										max_health: {
 											initialQuality: 8
@@ -371,10 +311,6 @@
 									}
 								}
 								shock: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										bounces: {
 											initialQuality: 9
@@ -426,10 +362,6 @@
 						abilities: {
 							abilities: {
 								constellation: {
-									lock: {
-										breaks: 0
-									}
-									points: 0
 									stats: {
 										constellation_radius: {
 											initialQuality: 9
@@ -455,10 +387,6 @@
 									}
 								}
 								invisibility: {
-									lock: {
-										breaks: 0
-									}
-									points: 0
 									stats: {
 										brightness: {
 											initialQuality: 8
@@ -472,10 +400,6 @@
 									}
 								}
 								phase: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										attack_damage: {
 											initialQuality: 7
@@ -498,10 +422,6 @@
 									}
 								}
 								starfall: {
-									lock: {
-										breaks: 0
-									}
-									points: 0
 									stats: {
 										bounce_chance: {
 											initialQuality: 7
@@ -540,10 +460,6 @@
 						abilities: {
 							abilities: {
 								skating: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										damage: { }
 										ignite: {
@@ -579,10 +495,6 @@
 						abilities: {
 							abilities: {
 								blink: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										cooldown: {
 											initialQuality: 2
@@ -615,10 +527,6 @@
 						abilities: {
 							abilities: {
 								barter: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										items_count: {
 											initialQuality: 1
@@ -629,10 +537,6 @@
 									}
 								}
 								looting: {
-									lock: {
-										breaks: 0
-									}
-									points: 0
 									stats: {
 										attack_damage: {
 											initialQuality: 8
@@ -649,13 +553,7 @@
 										}
 									}
 								}
-								neutrality: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
-									stats: { }
-								}
+								neutrality: { }
 							}
 							synergies: { }
 						}
@@ -676,10 +574,6 @@
 						abilities: {
 							abilities: {
 								satiety: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										chance: {
 											initialQuality: 10
@@ -709,10 +603,6 @@
 						abilities: {
 							abilities: {
 								stable: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										heal: {
 											initialQuality: 7
@@ -745,10 +635,6 @@
 						abilities: {
 							abilities: {
 								sacrifice: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										resistance: { }
 										stacks: {
@@ -776,10 +662,6 @@
 						abilities: {
 							abilities: {
 								pack: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										damage_modifier: {
 											initialQuality: 3
@@ -794,10 +676,6 @@
 									}
 								}
 								slots: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										amount: {
 											initialQuality: 6
@@ -816,7 +694,7 @@
 			}
 			weight: 4.0f
 		}
-		{ id: "5C5FCDCEC142F484", item: { components: { "relics:data": { abilities: { abilities: { retaliation: { lock: { breaks: 5 }, points: 0, stats: { cooldown: { initialQuality: 5 }, extension: { initialQuality: 8 }, miss_damage: { initialQuality: 8 }, miss_duration: { initialQuality: 1 }, projectile_damage: { initialQuality: 10 }, stun: { initialQuality: 4 }, stun_radius: { initialQuality: 1 }, window: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:shield_of_retaliation" } }
+		{ id: "5C5FCDCEC142F484", item: { components: { "relics:data": { abilities: { abilities: { retaliation: { stats: { cooldown: { initialQuality: 5 }, extension: { initialQuality: 8 }, miss_damage: { initialQuality: 8 }, miss_duration: { initialQuality: 1 }, projectile_damage: { initialQuality: 10 }, stun: { initialQuality: 4 }, stun_radius: { initialQuality: 1 }, window: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:shield_of_retaliation" } }
 		{
 			id: "40B592BAD7CB1317"
 			item: {
@@ -825,10 +703,6 @@
 						abilities: {
 							abilities: {
 								distortion: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										miss_chance: {
 											initialQuality: 5
@@ -836,10 +710,6 @@
 									}
 								}
 								glitch: {
-									lock: {
-										breaks: 0
-									}
-									points: 0
 									stats: {
 										fall_damage: { }
 										phase_time: {
@@ -851,10 +721,6 @@
 									}
 								}
 								illusion: {
-									lock: {
-										breaks: 0
-									}
-									points: 0
 									stats: {
 										duration: {
 											initialQuality: 8
@@ -891,10 +757,6 @@
 						abilities: {
 							abilities: {
 								fog: {
-									lock: {
-										breaks: 5
-									}
-									points: 0
 									stats: {
 										air_loss: {
 											initialQuality: 9
@@ -914,10 +776,6 @@
 									}
 								}
 								gaze: {
-									lock: {
-										breaks: 0
-									}
-									points: 0
 									stats: {
 										charges: {
 											initialQuality: 8
@@ -934,10 +792,6 @@
 									}
 								}
 								spectral_escape: {
-									lock: {
-										breaks: 0
-									}
-									points: 0
 									stats: {
 										cooldown: {
 											initialQuality: 7
@@ -962,8 +816,8 @@
 			}
 			weight: 2.0f
 		}
-		{ id: "69B51FF25B319EFA", item: { components: { "relics:data": { abilities: { abilities: { dispersion: { lock: { breaks: 5 }, points: 0, stats: { distribution_ratio: { initialQuality: 3 }, player_xp_ratio: { initialQuality: 10 }, same_item_bonus: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:experience_disperser" } }
-		{ id: "456C98E53559EC59", item: { components: { "relics:data": { abilities: { abilities: { envy: { lock: { breaks: 5 }, points: 0, stats: { incoming_damage_multiplier: { }, outgoing_damage_multiplier: { initialQuality: 6 } } }, gluttony: { lock: { breaks: 5 }, points: 0, stats: { early_multiplier: { initialQuality: 4 }, late_multiplier: { initialQuality: 10 } } }, greed: { lock: { breaks: 5 }, points: 0, stats: { chance: { initialQuality: 8 }, looting: { initialQuality: 3 }, luck: { initialQuality: 10 } } }, lust: { lock: { breaks: 5 }, points: 0, stats: { amount: { initialQuality: 4 }, time: { initialQuality: 10 } } }, pride: { lock: { breaks: 5 }, points: 0, stats: { multiplier: { initialQuality: 3 } } }, sloth: { lock: { breaks: 5 }, points: 0, stats: { speed: { initialQuality: 7 }, time: { initialQuality: 8 } } }, wrath: { lock: { breaks: 5 }, points: 0, stats: { early_multiplier: { initialQuality: 5 }, late_multiplier: { }, window: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:ring_of_the_seven_deadly_sins" } }
+		{ id: "69B51FF25B319EFA", item: { components: { "relics:data": { abilities: { abilities: { dispersion: { stats: { distribution_ratio: { initialQuality: 3 }, player_xp_ratio: { initialQuality: 10 }, same_item_bonus: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:experience_disperser" } }
+		{ id: "456C98E53559EC59", item: { components: { "relics:data": { abilities: { abilities: { envy: { stats: { incoming_damage_multiplier: { }, outgoing_damage_multiplier: { initialQuality: 6 } } }, gluttony: { stats: { early_multiplier: { initialQuality: 4 }, late_multiplier: { initialQuality: 10 } } }, greed: { stats: { chance: { initialQuality: 8 }, looting: { initialQuality: 3 }, luck: { initialQuality: 10 } } }, lust: { stats: { amount: { initialQuality: 4 }, time: { initialQuality: 10 } } }, pride: { stats: { multiplier: { initialQuality: 3 } } }, sloth: { stats: { speed: { initialQuality: 7 }, time: { initialQuality: 8 } } }, wrath: { stats: { early_multiplier: { initialQuality: 5 }, late_multiplier: { }, window: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:ring_of_the_seven_deadly_sins" } }
 	]
 	use_title: true
 }
