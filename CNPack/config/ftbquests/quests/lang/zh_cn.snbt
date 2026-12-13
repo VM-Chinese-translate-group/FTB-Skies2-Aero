@@ -1408,15 +1408,15 @@
 	]
 	quest.11D49C5B6C2D4CF0.title: "&7骷髅符石"
 	quest.11D700B66D601D89.quest_desc: [
-		"A lift you can't call is just a very slow room."
+		"叫不来的电梯，充其量也就是间会慢慢挪动的小屋。"
 		""
-		"Right-click a &2Station&r with &aCall Panels&r in hand to link them, then place them on that landing. Press one and the closest free car comes to that Station."
+		"右键点击&2停靠站&r，即可将手中的&a呼叫面板&r与之绑定，再把面板装在该层的电梯口。按下面板，离这里最近的空闲轿厢就会前来停靠。"
 		""
-		"Inside the cabin, a &aDestination Panel&r in the wall lists every floor, and Create's &2Contraption Controls&r work too. Picks queue up, and the car stops at each called floor on its way."
+		"轿厢内壁上的&a选层面板&r会列出所有楼层。你也可以用机械动力的&2动态结构控制器&r来选层。选中的楼层都会加入队列，轿厢会沿途停靠选中的楼层和发出呼叫的楼层。"
 		""
-		"Fit &2Bulkhead Doors&r and the cabin opens them at its stops, both in its own walls and on the landing."
+		"装上&2舱门&r后，每次轿厢停稳，轿厢门和所在楼层的层门都会自动打开。"
 	]
-	quest.11D700B66D601D89.title: "&aCalling a Car"
+	quest.11D700B66D601D89.title: "&a呼叫电梯"
 	quest.11EAC083A8DF86EC.quest_desc: [
 		"把你的&d法术书&r升级，就可以施放&c二阶法术&r，并能提升你的魔力条上限！"
 		""
@@ -2126,15 +2126,15 @@
 	]
 	quest.1AF7088248493BC4.title: "&6机械化餐食"
 	quest.1AF8319B463BFCF1.quest_desc: [
-		"&eCreate: Octo Arms&r adds the &aTentacle Rig&r, a Backtank fitted with four pneumatic arms that carries you over floors, walls and ceilings."
+		"&e机械动力：章鱼臂&r添加了&a触手背罐&r。这是一种装有四条气动机械臂的背罐，能带你在地面、墙壁和天花板上爬行。"
 		""
-		"Wear it in your chest slot and double jump to grab on. You move where you look, jump takes you up and sneak takes you down, and your hands stay free the whole time. Double jump again to be set down."
+		"将它装备到胸甲栏，连按两次跳跃键，机械臂就会抓住附近的方块。看向哪里就往哪里爬，按跳跃键上升，按潜行键下降，双手还能照常使用。再连按两次跳跃键，机械臂就会把你放下来。"
 		""
-		"Everything it does runs on the Backtank's Air, even hanging still under a ledge. The only way to refill it is to place it under a turning shaft. Run dry and it can only crawl slowly down to the nearest floor."
+		"机械臂的一切动作都要消耗背罐里的空气，哪怕只是挂在方块下方一动不动。要补充空气，只能把背罐放在旋转的传动杆下方。空气耗尽后，机械臂只能带你缓慢爬到下方最近的落脚处。"
 		""
-		"&eNote&r: The Rig grips ships like any other block, which makes clambering around a hull a lot less scary. The &dNetherite Tentacle Rig&r reaches further and uses half the Air."
+		"&e注意&r：机械臂也能像抓住普通方块一样抓住飞船，在船体外爬上爬下就安心多了。&d下界合金触手背罐&r的机械臂伸得更远，耗气量也减半。"
 	]
-	quest.1AF8319B463BFCF1.title: "&aTentacle Rig"
+	quest.1AF8319B463BFCF1.title: "&a触手背罐"
 	quest.1AFA348F161447F8.quest_desc: ["&a起重机系统&r也可以让连接的结构在一个轴上移动，与&a动力活塞&r不同的是其提供了多种红石控制选项。"]
 	quest.1AFA348F161447F8.title: "&a起重机系统"
 	quest.1B10A2DED0629D6B.quest_desc: [
@@ -6433,9 +6433,9 @@
 	quest.4F2FBBD82764C565.quest_desc: [
 		"只有在采掘机竖井底部位于正确的生物群系时，某些掉落物才会出现。"
 		""
-		"A &aDimensional Modifier&r lifts those biome limits, so every drop the miner's dimension offers is on the table."
+		"装上&a维度升级&r后，采掘机就不再受生物群系限制，能采出当前维度的所有掉落物。"
 	]
-	quest.4F2FBBD82764C565.title: "&aDimensional Modifier"
+	quest.4F2FBBD82764C565.title: "&a维度升级"
 	quest.4F3787D3DCAFBB6F.quest_desc: ["能瞬间破坏东西的话，谁还需要效率附魔啊？"]
 	quest.4F3787D3DCAFBB6F.title: "&f升级：瞬间破坏"
 	quest.4F3CA2DCE719D18A.quest_desc: [
@@ -7643,17 +7643,17 @@
 	]
 	quest.5F1A2C7D9B4E6081.title: "&f自动化&b亚马龙"
 	quest.5F3DF1E640D5CF10.quest_desc: [
-		"Climbing ten ladders to reach your storage room gets old fast. &eCreate: Turbolifts&r lets you build a proper elevator car out of ordinary blocks."
+		"每次去仓库都得爬十段梯子，没几趟就腻了吧？有了&e机械动力：高速电梯&r，你就能用普通方块搭出一间像样的电梯轿厢。"
 		""
-		"Run &aTurbolift Rail&r up opposite walls of the shaft, and plug a &2Track Power Unit&r into the end of a rail to power it."
+		"沿电梯井两面相对的墙壁竖直铺设&a高速电梯导轨&r，再将&2导轨动力单元&r接到导轨末端，为导轨提供动力。"
 		""
-		"Build the cabin from any blocks you like, with a &aCabin Carriage&r somewhere inside and a &2Guide Shoe&r on each side wall. Glue it all with &aSuper Glue&r, then right-click the carriage with a &2Wrench&r to assemble it."
+		"用你喜欢的方块搭建轿厢，在里面任意位置放一个&a轿厢架&r，再在两侧的墙上各装一个&2导靴&r。用&a强力胶&r把整个轿厢粘在一起，然后手持&2扳手&r右键点击轿厢架即可完成组装。"
 		""
-		"Every floor gets a &aStation&r. Stand on the landing, right-click the rail with the Station where the car should stop, then place the Station anywhere within 16 blocks."
+		"每层都需要一个&a停靠站&r。站在该层的电梯口，手持停靠站右键点击导轨上希望轿厢停靠的位置，再将停靠站放在距该位置16格以内的任意地方。"
 		""
-		"&eNote&r: The Track Power Unit runs on rotation. The &2Electric Track Power Unit&r takes FE from any mod's cables instead."
+		"&e注意&r：导轨动力单元需要接入旋转动力。&2电动导轨动力单元&r则使用FE供能，可连接任意模组的输电线缆。"
 	]
-	quest.5F3DF1E640D5CF10.title: "&aTurbolifts"
+	quest.5F3DF1E640D5CF10.title: "&a高速电梯"
 	quest.5F4BAB9B54CF7E4A.quest_desc: [
 		"&d陀螺仪&f会沿着所安装的轴向主动维持飞船水平。使其加速运转便能抵抗俯仰与滚转，并能消除多余的自旋惯性，让你在停止转向操作时飞船能迅速停转。"
 		""
@@ -7997,11 +7997,11 @@
 		"&o&7用于合成彩虹发电机"
 	]
 	quest.62DAE58CE4F111D8.quest_desc: [
-		"An &aInterdimensional Modifier&r lets a miner dig up drops from other dimensions too."
+		"装上&a跨维度升级&r后，采掘机还能采出其他维度的掉落物。"
 		""
-		"Pair it with a Dimensional Modifier and a single miner can reach every drop it knows about."
+		"再搭配维度升级，一台采掘机就能采出掉落物表中的所有物品。"
 	]
-	quest.62DAE58CE4F111D8.title: "&dInterdimensional Modifier"
+	quest.62DAE58CE4F111D8.title: "&d跨维度升级"
 	quest.62E203E1AC025DAF.quest_desc: ["&a锁链传动轮&r通过锁链相互连接，可以传输各种&e机械动力&r的物品以及&b旋转力&r。"]
 	quest.62E203E1AC025DAF.title: "&a锁链传动轮"
 	quest.63002C7AFB80AC48.quest_subtitle: "炽焰套装"
